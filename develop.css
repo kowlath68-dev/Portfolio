@@ -1,0 +1,51 @@
+ .qq {
+  background-position: center;
+  background: url("11.jpg");
+ background-repeat: no-repeat;
+ background-size: cover;
+ margin: 0;
+ padding: 0;
+ height: 100vh;
+ display: flex;
+ 
+}
+.cc{
+    text-align: center;
+    position: relative;
+    color: white;
+    top: 100px;
+    left: 445px;
+    border-radius: 40px;
+    border: 20px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+   width: 430px;
+   height: 440px;
+
+}
+#input{
+    width: 330px;
+    padding: 10px;
+    margin: 10px;
+    border: none;
+    background: radial-gradient(circle,rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+}
+.ll{
+    width: 350px;
+    padding: 10px;
+    margin: 10px;
+    background-color:green;
+    border: none;
+    color: white;
+}
+.bb{
+    padding: 13px;
+    border-radius: 40px;
+    border: none;
+    background-color: blue;
+    color: white;
+    outline: none;
+   
+}
+hr{
+    width: 350px;
+}

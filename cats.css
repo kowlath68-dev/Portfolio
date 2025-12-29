@@ -1,0 +1,28 @@
+.ca{
+     
+    font-family:'Times New Roman', Times, serif;
+    text-shadow: 1px 2px;
+    text-align: center;
+    color: black;
+    background-color: plum;
+    margin: 20px 30px ;
+    width: 300px;
+}
+#id{
+    color: blue;
+    line-height:20px;
+    font-size: large;
+    border: 5px outset black;
+    margin-left: 10px;
+    width: 10cap;
+    font: bolder;
+    margin: 50px 70px 80px 100px;
+   
+}
+body{
+    background-color: aqua;
+    background-image: url("dog.png");
+    background-repeat: repeat-y;
+    background-position: 15cap;
+
+}
